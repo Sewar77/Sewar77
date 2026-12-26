@@ -1,253 +1,120 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ────────────────────── HERO ────────────────────── --><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:164E63,100:6366F1&height=220&section=header&text=Sewar%20Al-Shorman&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%2F%20JORDAN&descSize=16&descAlignY=56&animation=fadeIn" alt="Sewar Al-Shorman — Software Engineer" width="100%" />
+</p><h3 align="center">I turn real-world problems into software that works in the real world.</h3><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=6366F1&center=true&vCenter=true&width=690&lines=Full-stack+development+%26+software+engineering;From+business+requirements+to+production;Always+learning.+Always+building." alt="Full-stack development and software engineering. From business requirements to production. Always learning, always building." />
+</p><p align="center">
+  <a href="https://sewarportfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sewar-jihad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sewarjihad793@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>About me
+I'm Sewar, a Software Engineer from Jordan with a bachelor's degree in Computer Science from Yarmouk University and a background in full-stack development and software development training.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=220&section=header&text=Sewar%20Al-Shorman&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Building%20real%20products%20for%20real%20people&descAlignY=57&descSize=17" width="100%" />
-</p>
+I'm particularly drawn to systems where the challenge isn't just building a beautiful interface. It's understanding how a business works, translating its rules into code, designing the data around them, and making all the pieces work together.
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Express+%7C+PostgreSQL;I+like+building+things+that+actually+get+used." alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sewar77&label=Profile%20Views&style=flat-square" />
-</p>
-
----
-
-## 👋 A little about me
-
-I'm **Sewar**, a Full Stack Developer from Jordan.
-
-I like taking an idea from:
-
-`"we need a system for this"`
-
-all the way to:
-
-`database → backend → frontend → deployment`
-
-I care about clean interfaces, understandable code, good database design, and building software that solves an actual problem.
-
-Right now, I'm especially focused on becoming stronger in **React, Next.js, TypeScript, backend architecture, problem solving, and system design**.
-
-```ts
+My experience spans web applications, administrative platforms, relational databases, authentication, and production deployment. I'm now expanding into enterprise software, communication systems, and integrations.
 const sewar = {
-  role: "Full Stack Developer",
+  role: "Software Engineer",
+  background: ["Full Stack Development", "Software Development Training"],
   location: "Jordan 🇯🇴",
-
-  frontend: [
-    "React",
-    "Next.js",
-    "TypeScript",
-    "JavaScript",
-    "Material UI",
-  ],
-
-  backend: [
-    "Node.js",
-    "Express.js",
-    "REST APIs",
-  ],
-
-  databases: [
-    "PostgreSQL",
-    "MongoDB",
-  ],
-
-  currentlyImproving: [
-    "System Design",
-    "Problem Solving",
-    "Software Architecture",
-  ],
-
-  goal: "Build software people actually want to use.",
+  mindset: "Understand the problem before writing the solution.",
+  curiousAbout: ["System Design", "Backend Architecture", "Enterprise Systems"],
+  goal: "Build software that makes someone's work a little easier.",
 };
+My approach to engineering
+I enjoy working across the entire lifecycle of a system, not just one part of it.
+```mermaid
+flowchart LR
+    A["Understand<br/>the problem"] --> B["Design<br/>the system"]
+    B --> C["Model the data<br/>& business rules"]
+    B --> D["Build the UI<br/>& APIs"]
+    C --> E["Integrate<br/>& validate"]
+    D --> E
+    E --> F["Deploy<br/>& improve"]
 ```
-
----
-
-## ⚡ My stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,nodejs,express,postgres,mongodb,git,github,postman,vscode&perline=7" />
-</p>
-
----
-
-## 🚀 What I enjoy building
-
+- Think in workflows, not just individual features.
+- Design the data carefully, because a good schema makes the rest of the system easier to maintain.
+- Build securely, with validation, authentication, authorization, and access control in mind.
+- Keep things understandable, for both the people using the software and the developers maintaining it.
+My technical stack
+Technologies I work with
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Frontend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,materialui&perline=6" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material UI" /><br/><br/>
+      Responsive interfaces, reusable components, state management, forms, accessibility.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Backend &amp; APIs</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,js,ts&perline=6" alt="Node.js, Express, JavaScript, TypeScript" /><br/><br/>
+      REST APIs, business logic, JWT authentication, role-based permissions, server-side validation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Databases</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma&perline=6" alt="PostgreSQL, MongoDB, Prisma" /><br/><br/>
+      Relational modeling, database migrations, queries, relationships, and data integrity.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Development &amp; Deployment</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode,linux&perline=6" alt="Git, GitHub, Postman, Docker, VS Code, Linux" /><br/><br/>
+      Version control, API testing, debugging, VPS deployment, and development workflows.
+    </td>
+  </tr>
+</table>Other tools I've worked with: Cloudinary · TanStack Query · React Hook Form · Zod · Joi · Bootstrap
+The technologies I'm growing into
+<p>
+  <img src="https://skillicons.dev/icons?i=php,linux,bash" alt="PHP, Linux, Bash" />
+</p>I'm expanding beyond traditional web development into enterprise communication and integrated systems.
+Area	What I'm exploring
+Backend engineering	PHP, existing codebases, backend services
+Linux & servers	Shell commands, Bash, server administration, logs, troubleshooting
+IVR & contact centers	Interactive Voice Response, call flows, routing, voice applications
+CRM & ticketing	Customer management systems, ticket lifecycle, support workflows
+System integration	External APIs, SMS and WhatsApp integrations, business automation
+Software architecture	System design, maintainability, scalability, and problem solving
+Selected projects
+I like building applications that reflect real business needs, with the complexity behind the interface taken seriously.
+Training Center Management Platform
+An operational management system for an actual training center, bringing student records, training programs, class scheduling, trainers, contracts, and payments together.
 
-### 🎨 Frontend
+Engineering focus: relational database design, role-based permissions, administrative workflows, financial tracking, search and filtering, and production deployment.
 
-I enjoy building interfaces that are:
+Next.js · TypeScript · PostgreSQL
+Subh — Bilingual Educational Platform
+A content and book platform built for Arabic and English audiences, with workshops, books, content management, a shopping cart, and an administrative dashboard.
 
-* Responsive
-* Reusable
-* Accessible
-* Easy to navigate
-* Connected to real backend systems
+Engineering focus: multilingual experiences, structured content, image uploads, authentication, REST API design, and data management.
 
-**Main tools**
+React · Material UI · Node.js · Express · PostgreSQL
+AqarDesk — Real Estate Management Platform
+An Arabic-first property management dashboard for managing listings, property images, inquiries, and advertisement workflows.
 
-`React` `Next.js` `TypeScript` `MUI`
+Engineering focus: RTL interfaces, reusable forms, relational data, property status workflows, and dashboard usability.
 
-</td>
+Next.js · TypeScript · Prisma · PostgreSQL
+EduFlex — Learning Management System
+An educational platform centered on courses, classes, assignments, grades, and user access.
 
-<td width="50%" valign="top">
+Engineering focus: role-based workflows, application logic, API integration, and data relationships.
 
-### ⚙️ Backend
+React · Node.js · PostgreSQL
+<p>
+  <a href="https://sewarportfolio.onrender.com"><strong>Explore my portfolio →</strong></a>
+</p>Beyond writing code
+My experience as a software development trainer has shaped the way I engineer software.
 
-I enjoy working on:
+Teaching challenges me to explain why a solution works, not merely how to write it. It's made me more intentional about naming, structure, debugging, and the decisions that make a codebase easier for someone else to understand.
 
-* REST APIs
-* Authentication
-* Authorization
-* Business logic
-* Validation
-* Security
-* Database architecture
-
-**Main tools**
-
-`Node.js` `Express` `PostgreSQL`
-
-</td>
-</tr>
-</table>
-
----
-
-# ✦ Projects I'm proud of
-
-### 🎓 Training Center Management Platform
-
-A full-stack system built around the real operational needs of a training center.
-
-Instead of treating it as a simple CRUD application, I worked on workflows involving:
-
-`Students` → `Courses` → `Tracks` → `Classes` → `Schedules` → `Payments`
-
-Some of the engineering problems behind it include:
-
-* Authentication and authorization
-* Role-based permissions
-* Class scheduling
-* Trainer and classroom management
-* Financial tracking
-* Search, filtering and sorting
-* Relational database design
-* Server-side validation
-* Administrative workflows
-* Production deployment
-
-**Built with**
-
-`Next.js` `TypeScript` `Node.js` `PostgreSQL`
-
-<br>
-
-### 📚 Bilingual Educational Platform
-
-A full-stack platform for educational books and content with support for both **Arabic and English**.
-
-It includes:
-
-* Books and categories
-* Content management
-* Administrative dashboard
-* Image uploads
-* Authentication
-* Role-based access
-* Structured page sections
-* REST APIs
-* PostgreSQL
-* Responsive interfaces
-
-**Built with**
-
-`React` `Material UI` `Node.js` `Express` `PostgreSQL`
-
----
-
-## 🧩 Things I care about
-
-```text
-Clean Code                ████████████████████
-Good UX                   ███████████████████░
-Database Design           ███████████████████░
-Backend Security          ██████████████████░░
-Learning                  ████████████████████
-Shipping Real Products    ████████████████████
-```
-
----
-
-## 📊 GitHub Activity
-
+I bring that same perspective to engineering: a solution is better when the next developer can work with it confidently.
+GitHub activity
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Sewar77&theme=transparent&hide_border=true"
-    alt="Sewar's GitHub Streak"
-  />
-</p>
-
----
-
-## 🧠 Currently sharpening
-
-<p align="center">
-
-`Advanced React`
-`Next.js`
-`TypeScript`
-`Problem Solving`
-`System Design`
-`Software Architecture`
-`Backend Security`
-
-</p>
-
----
-
-## 💬 A bit beyond the code
-
-I also work as a **software development trainer**, which means I spend part of my time turning technical ideas into something other developers can understand.
-
-Teaching has made me care even more about writing code that another developer can open six months later and still understand.
-
----
-
-## 🤝 Let's connect
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/sewar-jihad">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:sewarjihad793@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</p>
-
-<p align="center">
-  <b>Open to Full Stack, Frontend, Backend and Software Engineering opportunities.</b>
-</p>
-
-<br>
-
-<p align="center">
-  <i>"Still learning. Still building. Still shipping."</i>
-</p>
-
-<!-- ===================== FOOTER ===================== -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f172a&height=120&section=footer" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Sewar77&theme=transparent&hide_border=true&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" alt="Sewar's GitHub contribution streak" />
+</p><p align="center">
+  <strong>I started by building websites. I stayed for the engineering.</strong>
+</p><p align="center">
+  <sub>Learning continuously · Building intentionally · Improving with every project</sub>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:164E63,100:111827&height=110&section=footer" alt="" width="100%" />
 </p>
